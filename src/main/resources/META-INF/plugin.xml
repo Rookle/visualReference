@@ -1,0 +1,19 @@
+<idea-plugin>
+    <id>com.rookle.visualReference</id>
+    <name>VisualReference</name>
+    <version>1.0</version>
+    <vendor url="https://github.com/Rookle">Rookle</vendor>
+
+    <description><![CDATA[
+    查找方法的调用关系树，然后使用diagram显示调用关系----------------------------
+  ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+    <depends>com.intellij.diagram</depends>
+
+
+    <extensions defaultExtensionNs="com.intellij">
+        <diagram.Provider implementation="com.rookle.visualreference.diagram.MethodCallDiagramProvider"/>
+    </extensions>
+</idea-plugin>
